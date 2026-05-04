@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Todo list</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo List for students</h1>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter a task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+      <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <ul  id="taskList"></ul>
+    
+  </div>
+
+  <script src="todo.js"></script>
+</body>
+</html>
